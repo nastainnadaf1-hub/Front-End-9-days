@@ -1,0 +1,47 @@
+.main-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+.location-button {
+  margin-top: 25px;
+  background-color: rgb(0, 0, 0);
+  color: #5c0e0e;
+  border: none;
+  padding: 25px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.location-para {
+  margin-top: 30px;
+}
+.kfc-logo-name {
+  color: red;
+  font-size: 40px;
+  font-weight: bold;
+}
+.logo-details {
+  display: flex;
+  gap: 40px;
+}
+.deals-name {
+  margin-top: 40px;
+}
+.menu-name {
+  margin-top: 40px;
+}
+.logo-end-info {
+  display: flex;
+  gap: 30px;
+  justify-content: space-around;
+  height: 80vh;
+}
+.hr-style {
+  margin-top: 20px;
+}
+.sign-in {
+  margin-top: 20px;
+}

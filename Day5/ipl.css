@@ -1,0 +1,36 @@
+.main-card{
+    background-color:rgb(247, 172, 185);
+    display:flex;
+    text-align:center;
+}
+.ipl{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    height:20vh;
+    width: 20vw;
+}
+
+
+.ipl2{
+display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    height:30vh;
+    width: 15vw;
+    background-color: rgb(190, 95, 0);
+}
+
+
+.main-card2{
+   display: flex;
+   text-align: center;
+   background-color: antiquewhite; 
+}
+
+
+.rahul{
+    padding-top:10%;
+
+}
+

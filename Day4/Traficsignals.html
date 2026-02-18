@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>trafic signals</title>
+    <style>
+      .lights {
+        background-color: black;
+        height: 250px;
+        width: 100px;
+        border: 2px solid yellow;
+        padding-left: 40px;
+        padding-top: 30px;
+        border-radius: 30%;
+      }
+
+      .red-light {
+        background-color: red;
+        height: 60px;
+        width: 60px;
+        margin-bottom: 20px;
+        border-radius: 50%;
+      }
+      .yellow-light {
+        background-color: yellow;
+        height: 60px;
+        width: 60px;
+        margin-bottom: 20px;
+        border-radius: 50%;
+      }
+      .green-light {
+        background-color: green;
+        height: 60px;
+        width: 60px;
+        margin-bottom: 20px;
+        border-radius: 50%;
+      }
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        height: 250px;
+        width: 80px;
+      }
+      .main.container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        height: 100vh;
+      }
+      .stop-button {
+        background-color: red;
+        padding: 10px;
+        font-size: 20px;
+        border: none;
+        border-radius: 20px;
+      }
+      .ready-button {
+        background-color: rgb(10, 105, 10);
+        padding: 10px;
+        font-size: 20px;
+        border: none;
+        border-radius: 20px;
+      }
+      .go-button {
+        background-color: yellow;
+        padding: 10px;
+        font-size: 20px;
+        border: none;
+        border-radius: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main container">
+      <div class="lights">
+        <div class="red-light" id="red"></div>
+        <div class="yellow-light" id="yellow"></div>
+        <div class="green-light" id="green"></div>
+      </div>
+      <div class="buttons">
+        <button class="stop-button" onclick="red()">STOP</button>
+        <button class="ready-button" onclick="ready()">READY</button>
+        <button class="go-button" onclick="go()">GO</button>
+      </div>
+    </div>
+    <script src="Traficsignals.js"></script>
+  </body>
+</html>

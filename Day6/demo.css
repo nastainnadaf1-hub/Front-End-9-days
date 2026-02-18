@@ -1,0 +1,55 @@
+
+
+.card{
+    width: 700px;
+    margin: 50px;
+    display: flex;
+    background-color:rgb(20, 20, 29);
+    padding: 20px;
+    color: #fff;
+
+}
+.left{
+    width: 220px;
+    border-radius: 10px;
+    
+}
+.right{
+    padding-left: 20px;
+
+}
+.tag{
+    color: #eeeb45;
+    
+
+    
+
+}
+.skills{
+    display: flex;
+    margin-top:10px ;
+    gap: 10px;
+
+
+}
+.skill{
+    background-color:blueviolet;
+    padding:10px;
+    border-radius: 8px;
+}
+.img{
+    height: 150px;
+    width: 150px;
+    margin-top: 75px;
+
+}
+
+.img{
+    height: 150x;
+    width: 150px;
+    margin: left 20px;
+
+}
+.images{
+    background-color: rgb(32, 32, 49);
+}

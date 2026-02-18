@@ -1,0 +1,10 @@
+.main heading {
+  color: red;
+  text-align: center;
+  background-color: saddlebrown;
+}
+.button {
+  color: rgb(255, 226, 220);
+  text-align: end;
+  background-color: rgb(31, 19, 139);
+}

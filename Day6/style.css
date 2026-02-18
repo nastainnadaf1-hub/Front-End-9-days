@@ -1,0 +1,28 @@
+.hero{
+    background-color: rgb(110, 110, 110);
+    gap: 10px;
+    display:flex;
+}
+
+.logo{
+    height:11vh;
+    width: 5vw;
+
+
+}
+.main-heading{
+
+    background-color:rgb(110, 110, 110);
+    display:flex;
+    justify-content: space-between;
+
+}
+
+.main-card{
+    background-color: black;
+    color: #fff;
+    display:flex;
+    height:80% ;
+    flex-direction:row ;
+
+}

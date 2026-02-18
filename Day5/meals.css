@@ -1,0 +1,24 @@
+.main-card {
+  background-image: url("https://wallpapers.com/images/hd/food-4k-spdnpz7bhmx4kv2r.jpg");
+  height: 100vh;
+
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-self: center;
+  align-items: end;
+}
+
+.main-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: end;
+}
+
+.book-2 {
+  background-color: yellow;
+  height: 30vh;
+  width: 100vw;
+  background-size: 20%;
+}

@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(182, 130, 130);
+  padding: 10px 30px;
+  border-radius: 15px;
+}
+
+.logo {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+}
+
+.text {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.btn {
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 6px 12px;
+  background-color: rgb(247, 239, 203);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.banner {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.front-img {
+  display: flex;
+  justify-content: center;
+}
+
+.img {
+  width: 95%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+
+.all-img {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.card {
+  width: 260px;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.view {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ff5a5f;
+  color: white;
+  cursor: pointer;
+}
+
+.view:hover {
+  background: #e0484d;
+}
+
+
+.footer {
+  background: #111;
+  color: #ccc;
+  padding: 40px 60px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col h4 {
+  color: #fff;
+}
+
+.brand h2 span {
+  color: #ff9800;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border: none;
+}
+
+.newsletter button {
+  background: #ff9800;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

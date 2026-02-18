@@ -1,0 +1,8 @@
+.main-heading {
+    background-image: url("https://pixnio.com/free-images/flora-plants/fruits/strawberries-pictures/strawberries-close-up.jpg");
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
